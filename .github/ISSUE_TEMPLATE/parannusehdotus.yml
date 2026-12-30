@@ -8,6 +8,19 @@ body:
     attributes:
       value: |
         Käytä tätä lomaketta, kun ehdotat olemassa olevan RYTV-sisällön parantamista, tarkentamista tai täydentämistä.
+  - type: dropdown
+    id: domain
+    attributes:
+      label: "Toimiala"
+      description: "Valitse toimiala, johon sisältö kuuluu. Oletuksena on Yleinen."
+      options:
+        - "Yleinen"
+        - "Talo"
+        - "Infra"
+        - "Kaupunki"
+      default: 0
+    validations:
+      required: true
   - type: input
     id: content
     attributes:
