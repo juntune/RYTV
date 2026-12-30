@@ -10,6 +10,19 @@ body:
         Käytä tätä lomaketta uuden RYTV-sisällön, toiminnallisuuden tai laajemman kehitysajatuksen ehdottamiseen.
 
         Jos ehdotuksesi koskee olemassa olevan sisällön parantamista, käytä Kehitysehdotus-lomaketta.
+  - type: dropdown
+    id: domain
+    attributes:
+      label: "Toimiala"
+      description: "Valitse toimiala, johon idea liittyy. Oletuksena on Yleinen."
+      options:
+        - "Yleinen"
+        - "Talo"
+        - "Infra"
+        - "Kaupunki"
+      default: 0
+    validations:
+      required: true
   - type: input
     id: idea
     attributes:

@@ -9,6 +9,19 @@ body:
     attributes:
       value: |
         Ilmoita tällä lomakkeella RYTV-sisällössä havaitsemastasi virheestä.
+  - type: dropdown
+    id: domain
+    attributes:
+      label: "Toimiala"
+      description: "Valitse toimiala, johon virheellinen sisältö kuuluu. Oletuksena on Yleinen."
+      options:
+        - "Yleinen"
+        - "Talo"
+        - "Infra"
+        - "Kaupunki"
+      default: 0
+    validations:
+      required: true
   - type: input
     id: content
     attributes:
